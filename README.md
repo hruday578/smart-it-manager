@@ -2,17 +2,20 @@
 
 An internal tool that replaces spreadsheets for tracking a company's **employees, IT assets, software subscriptions and recurring technology costs**. Built for the PayAssured Full Stack Internship Assignment.
 
-> Built by: _your name_ · Contact: _your email_
+> Built by: Hrudayananda · Contact: Hrudayreddy310@gmail.com
 
 ## Screenshots
-
 | Dashboard | IT asset list |
 |---|---|
-| ![Dashboard](screenshots/01-dashboard.png) | ![Asset list](screenshots/02-asset-list.png) |
-| **IT asset detail** | **Subscription list** |
-| ![Asset detail](screenshots/03-asset-detail.png) | ![Subscription list](screenshots/04-subscription-list.png) |
-| **Subscription detail** | |
-| ![Subscription detail](screenshots/05-subscription-detail.png) | |
+| ![Dashboard](screenshots/Dashboard-1.png) | ![Asset list](screenshots/IT_asset-1.png) |
+
+| IT asset detail | Subscription list |
+|---|---|
+| ![Asset detail](screenshots/Asset_detail-1.png) | ![Subscription list](screenshots/Subcriptions-1.png) |
+
+| Subscription detail |
+|---|
+| ![Subscription detail](screenshots/Subcription_details-1.png) |
 
 ## Features implemented
 

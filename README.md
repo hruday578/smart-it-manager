@@ -16,7 +16,10 @@ An internal tool that replaces spreadsheets for tracking a company's **employees
 | Subscription detail |
 |---|
 | ![Subscription detail](screenshots/Subcription_details-1.png) |
+**Dashboard charts**
 
+![Dashboard charts 1](screenshots/Dashboard-2.png)
+![Dashboard charts 2](screenshots/Dashboard-3.png)
 ## Features implemented
 
 **Employees** - create, list, edit; filter by department and status; search; unique Employee ID and email; only *Active* employees can receive assets; view the assets assigned to an employee.
